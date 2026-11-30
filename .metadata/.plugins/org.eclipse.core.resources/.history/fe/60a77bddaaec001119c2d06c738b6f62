@@ -1,0 +1,26 @@
+package app;
+
+import java.awt.BorderLayout;
+
+import javax.swing.JFrame;
+import javax.swing.JMenuBar;
+import javax.swing.JTabbedPane;
+
+public class App {
+
+	public static void main(String[] args) {
+		JFrame ventana = new JFrame("Ventana principal");
+		ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		ventana.setSize(800, 500);
+		ventana.setLocationRelativeTo(null);
+		ventana.setLayout(null);
+		
+		JMenuBar barra = new JMenuBar();
+		
+		
+		JTabbedPane panel = new JTabbedPane();
+
+		ventana.setVisible(true);
+	}
+
+}

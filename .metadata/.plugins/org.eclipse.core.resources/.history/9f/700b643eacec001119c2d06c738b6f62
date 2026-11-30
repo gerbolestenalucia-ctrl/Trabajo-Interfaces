@@ -1,0 +1,22 @@
+package app;
+
+import javax.swing.JCheckBox;
+import javax.swing.JFrame;
+import javax.swing.JTextField;
+
+public class Ventana1 extends JFrame{
+	private JTextField txtNombre;
+	private JTextField txtCorreo;
+	private JCheckBox chkAviso;
+	
+	public Ventana1() {
+		
+	}
+	
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}
