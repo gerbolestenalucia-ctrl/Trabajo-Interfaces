@@ -21,7 +21,7 @@ import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.ListSelectionListener;
 import javax.swing.table.DefaultTableModel;
 
-public class Ventana1 extends JFrame{
+public class Ventana1 extends JPanel{
     private JTextField txtNombre;
     private JTextField txtApellidos;
     private JTextField txtTelefono;
@@ -32,8 +32,7 @@ public class Ventana1 extends JFrame{
     private DefaultTableModel modelo;
  
     public Ventana1() {
-        setTitle("Formulario de datos");
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);    
+        
         
         JPanel panel = new JPanel(new GridBagLayout());
         setLayout(new BorderLayout());
@@ -237,9 +236,6 @@ public class Ventana1 extends JFrame{
 
             }
         });
- 
-        pack();
-        setLocationRelativeTo(null);
     }
     private boolean socioDuplicado(String nombre, String apellidos, String telefono) {
         for (int i = 0; i < modelo.getRowCount(); i++) {
