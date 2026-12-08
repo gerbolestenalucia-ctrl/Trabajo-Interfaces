@@ -13,13 +13,17 @@ public class App {
 	JFrame ventanaPrincipal = new JFrame("Ventana Principal");
 	ventanaPrincipal.setSize(900,600);
 	ventanaPrincipal.setLayout(new BorderLayout());
+	ventanaPrincipal.setLocationRelativeTo(null);
 	ventanaPrincipal.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 	
 	JMenuBar barraMenu= new JMenuBar();
 	JTabbedPane panel= new JTabbedPane();
 	
-	Ventana1 panelSocios = new Ventana1();
+	//Ventana1 panelSocios = new Ventana1();
+	//Ventana2 panelActividades = new Ventana2();
 	Ventana2 panelActividades = new Ventana2();
+	Ventana1 panelSocios = new Ventana1(panelActividades);
+	
 	Ventana3 panelGraficas= new Ventana3();
 	Ventana4 panelOcupacion= new Ventana4();
 

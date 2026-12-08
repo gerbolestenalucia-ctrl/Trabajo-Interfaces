@@ -30,9 +30,11 @@ public class Ventana1 extends JPanel{
     
     private JTable tabla;
     private DefaultTableModel modelo;
+    
+    private Ventana2 panelActividades;
  
-    public Ventana1() {
-        
+    public Ventana1(Ventana2 panelActividades) {
+        this.panelActividades = panelActividades;
         
         JPanel panel = new JPanel(new GridBagLayout());
         setLayout(new BorderLayout());
@@ -119,7 +121,6 @@ public class Ventana1 extends JPanel{
         JScrollPane scroll = new JScrollPane(tabla);
         add(scroll, BorderLayout.CENTER);
         
-        
         // Fila 5: botón añadir
         JButton btnAlta = new JButton("Alta");
         c.gridx = 0;
@@ -139,13 +140,14 @@ public class Ventana1 extends JPanel{
                 String apellidos = txtApellidos.getText().trim();
                 String telefono = txtTelefono.getText().trim();
                 String edad = txtEdad.getText().trim();
-                String cuotas = (String) cmbCuota.getSelectedItem();
+                String cuotas = cmbCuota.getSelectedItem().toString();
                 
                 if (socioDuplicado(nombre, apellidos, telefono)) {
                     return;
                 }
                 
                 modelo.addRow(new Object[] {nombre, apellidos, telefono, edad, cuotas});
+                panelActividades.añadirSocio(nombre, apellidos);
             }
         });
         
@@ -301,15 +303,15 @@ public class Ventana1 extends JPanel{
     
     private void mostrarAviso(String mensaje){
     	JOptionPane.showMessageDialog(
-                this,
-                mensaje,
-                "Revisa los datos",
+    			this, mensaje, "Revisa los datos",
                 JOptionPane.WARNING_MESSAGE);
     }
     
  
     public static void main(String[] args) {
-        Ventana1 ventana = new Ventana1();
+    	Ventana2 panelActividades = new Ventana2();
+    	
+        Ventana1 ventana = new Ventana1(panelActividades);
         ventana.setVisible(true);
     }
 }

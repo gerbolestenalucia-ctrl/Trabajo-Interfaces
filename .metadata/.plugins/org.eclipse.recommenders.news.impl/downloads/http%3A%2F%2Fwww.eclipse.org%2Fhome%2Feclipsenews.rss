@@ -7,6 +7,195 @@
     <language>en</language>
     
     <item>
+  <title>opVisualizer v5.0.0 is available!</title>
+  <link>https://newsroom.eclipse.org/news/announcements/opvisualizer-v500-available</link>
+  <description>
+&lt;span&gt;opVisualizer v5.0.0 is available!&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Christopher Radinger&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-08T09:25:52-05:00" title="Tuesday, December 8, 2026 - 09:25"&gt;Tue, 2026-12-08 09:25&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;The openPASS project has released opVisualizer v5.0.0, improving OpenDRIVE compatibility and refining how road objects and traffic signs are displayed.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Release highlights:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Selects road-object assets using both OpenDRIVE type and subtype.&lt;/li&gt;
+&lt;li&gt;Updates traffic-sign asset mappings and signal-code handling, including support for signal subtypes.&lt;/li&gt;
+&lt;li&gt;Improves addressable asset lookup by checking that a resource is available before loading it.&lt;/li&gt;
+&lt;li&gt;Updates the OpenDRIVE object-and-signal demo and sample attribute mappings.&lt;/li&gt;
+&lt;li&gt;Refreshes the developer guide and documentation build instructions, with pinned Sphinx dependencies and versioned documentation.&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;
+      </description>
+  <pubDate>Tue, 08 Dec 2026 14:25:52 +0000</pubDate>
+    <dc:creator>Christopher Radinger</dc:creator>
+    <guid isPermaLink="false">44166 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>opVisualizer v4.2.0 is available!</title>
+  <link>https://newsroom.eclipse.org/news/announcements/opvisualizer-v420-available</link>
+  <description>
+&lt;span&gt;opVisualizer v4.2.0 is available!&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Christopher Radinger&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-08T07:47:20-05:00" title="Tuesday, December 8, 2026 - 07:47"&gt;Tue, 2026-12-08 07:47&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;The openPASS project has released opVisualizer v4.2.0, improving compatibility with updated OpenDRIVE and simulation-output conventions.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Release highlights:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Aligns signal types and trace XML attributes with updated specifications.&lt;/li&gt;
+&lt;li&gt;Moves 3D model pivots to the bounding-box center.&lt;/li&gt;
+&lt;li&gt;Removes handling of rear-axle position attributes.&lt;/li&gt;
+&lt;li&gt;Supports simulation output schema 0.0.3; &lt;code&gt;run_id&lt;/code&gt; is optional and defaults to &lt;code&gt;0&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Visualizes OSI-standard indicator and brake-light states, including emergency-braking animation.&lt;/li&gt;
+&lt;li&gt;Makes the HTML user manual accessible from the application menu.&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;
+      </description>
+  <pubDate>Tue, 08 Dec 2026 12:47:20 +0000</pubDate>
+    <dc:creator>Christopher Radinger</dc:creator>
+    <guid isPermaLink="false">44165 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem</title>
+  <link>https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and</link>
+  <description>
+&lt;span&gt;Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Natalia Loungou&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-08T06:00:00-05:00" title="Tuesday, December 8, 2026 - 06:00"&gt;Tue, 2026-12-08 06:00&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS – 8 December 2026&lt;/strong&gt;&amp;nbsp;– The&lt;a href="https://eclipse.org" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced the beta launch of&amp;nbsp;&lt;a href="https://ai-registry.org" rel="nofollow"&gt;&lt;u&gt;AI Registry&lt;/u&gt;&lt;/a&gt;, a new open source, vendor-neutral registry that helps developers and organisations discover, inspect and manage trust in AI agent components, including MCP servers, Agent Skills, Agent Plugins, A2A agents and sandbox extensions. By bringing together publisher information, provenance and independent approval decisions, AI Registry makes it easier for developers to find and assess AI components while helping organisations reduce duplicated reviews, apply consistent governance policies and retain control over which tools and providers they trust.&lt;/p&gt;
+&lt;p dir="ltr"&gt;As AI agents gain access to code, files, APIs, and enterprise systems, developers and organisations face a growing challenge: understanding where third-party AI components originate, who publishes them, and which organisations have evaluated or approved them. With these components distributed across different ecosystems, this information is often fragmented, making it harder for developers to assess what they're using and for organisations to maintain consistent security and governance practices across AI tools.&lt;/p&gt;
+&lt;p dir="ltr"&gt;AI Registry addresses these challenges through a shared discovery and trust layer that works across AI tools and component formats. By making publisher information, provenance, version details and independent approval decisions accessible through common infrastructure, it helps developers make informed choices, organisations reuse trust decisions and reduce duplicated reviews, and tool providers integrate these capabilities into their products.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p dir="ltr"&gt;"As AI agents become more capable and gain access to a growing range of tools and services, developers and organisations need better ways to understand what they're using and who stands behind it," said Mike Milinkovich, Executive Director of the Eclipse Foundation. "AI Registry makes provenance and independent approval decisions transparent and reusable across the ecosystem. Rather than asking everyone to rely on a single authority to determine what's trustworthy, we're giving organisations the infrastructure to make their own decisions, while supporting an open and interoperable AI ecosystem."&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 dir="ltr"&gt;&lt;br&gt;&lt;strong&gt;One discovery and trust layer across AI tools and ecosystems&lt;/strong&gt;&lt;/h3&gt;
+&lt;p dir="ltr"&gt;AI Registry provides a common discovery interface for multiple AI component types, connecting existing ecosystems and making it easier for developers and tools to find and inspect available capabilities.&lt;/p&gt;
+&lt;p dir="ltr"&gt;At launch, AI Registry supports five types of AI agent components:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Model Context Protocol (MCP) servers:&lt;/strong&gt; Connect AI agents to external tools, services, and data sources.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Agent Skills:&lt;/strong&gt; Package instructions and supporting resources that extend agent capabilities.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Agent Plugins:&lt;/strong&gt; Bundle agent capabilities into reusable packages.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Agent-to-Agent (A2A) agents:&lt;/strong&gt; Enable communication and collaboration between AI agents.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Sandbox extensions:&amp;nbsp;&lt;/strong&gt;Add tools and features to sandboxed agent environments, such as&amp;nbsp;&lt;a href="https://enclave.eclipse.dev/" rel="nofollow"&gt;&lt;u&gt;Eclipse Enclave&lt;/u&gt;&lt;/a&gt; and&amp;nbsp;&lt;a href="https://www.docker.com/products/docker-sandboxes/" rel="nofollow"&gt;&lt;u&gt;Docker Sandboxes&lt;/u&gt;&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;At launch, AI Registry lists over 1,500 AI agent components from more than 100 upstream sources, including the official MCP Registry, without replacing existing repositories or hosting the underlying AI components. Organisations including Amazon Web Services, Docker, EclipseSource, TypeFox, the MOSAICO consortium, OPCoach and the Eclipse Theia project publish their own approvals. This approach supports existing standards and publishing workflows while making components discoverable through shared infrastructure.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Developers can use the&lt;a href="https://ai-registry.org/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;AI Registry website&lt;/u&gt;&lt;/a&gt; to discover AI components, inspect publisher and approval information, and access installation instructions for compatible tools. A public API enables integration into other development environments. Since Eclipse Theia 1.73, developers have been able to discover and install MCP servers and Agent Skills directly within the IDE, alongside traditional extensions from Open VSX. Subsequent releases have expanded this integration to support Agent Plugins.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;h3 dir="ltr"&gt;&lt;strong&gt;Making trust decisions transparent and reusable&lt;/strong&gt;&lt;/h3&gt;
+&lt;p dir="ltr"&gt;A key innovation of AI Registry is its approach to trust. Rather than relying on a single authority to determine which components are trustworthy, organisations can publish their own approval decisions and choose whose approvals they recognise. These decisions can be reused across AI tools, helping organisations reduce duplicated security reviews, apply consistent policies and retain control over their own trust requirements.&lt;/p&gt;
+&lt;p dir="ltr"&gt;This approach enables several practical capabilities:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Transparent provenance:&amp;nbsp;&lt;/strong&gt;Developers can see where a component originates, who publishes it, and which organisations have approved it.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Reusable approvals:&lt;/strong&gt; Organisations can publish their own approvals and recognise those from selected third parties, reducing the need to repeat security reviews across teams and tools.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Version-aware approvals:&lt;/strong&gt; Approvals can track the latest version or reference specific versions and source revisions, helping organisations identify changes that have not been reviewed.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Consistent governance:&lt;/strong&gt; Enterprises can use shared approval information to maintain consistent policies across AI development environments and, where supported, control which components developers and AI agents can install.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Source-level approvals:&lt;/strong&gt; Organisations can approve an entire publisher-controlled catalogue or collection, allowing newly published components from that source to be automatically covered by their chosen approval policy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;AI Registry complements existing security assessments rather than replacing them or declaring components universally safe. By making provenance and independent approval decisions accessible across tools, it helps organisations streamline their own review processes and adopt new AI capabilities with greater confidence.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p dir="ltr"&gt;“The AI ecosystem needs open, vendor-neutral infrastructure that puts choice and control in the hands of developers, organisations, and technology providers,” said Thabang Mashologu, Chief Marketing Officer and Head of Products at the Eclipse Foundation. “AI Registry helps make that possible by enabling shared trust and greater interoperability across AI tools, without centralising control.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;h3 dir="ltr"&gt;&lt;strong&gt;Open infrastructure for the AI development ecosystem&lt;/strong&gt;&lt;/h3&gt;
+&lt;p dir="ltr"&gt;As shared, open source infrastructure, AI Registry supports different participants in the AI ecosystem while allowing them to retain control over their products, workflows, and decisions.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;For developers:&lt;/strong&gt; Discover AI components across supported formats, inspect provenance and approvals, and make informed choices based on sources they trust, including their employer. Compatible development tools can bring these capabilities directly into existing workflows.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;For AI tool providers:&lt;/strong&gt; Integrate registry data through the public API or command-line tools, build curated catalogues of AI components, and retain control over filtering, installation and the user experience.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;For enterprises and platform teams:&lt;/strong&gt; Reduce duplicated review efforts and apply consistent trust policies across AI development environments, using approval information from organisations they choose to trust.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;For AI component publishers:&lt;/strong&gt; Make components discoverable across participating tools while maintaining control over existing repositories and authoritative publishing sources.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;h3 dir="ltr"&gt;&lt;strong&gt;Building on the Open VSX ecosystem&lt;/strong&gt;&lt;/h3&gt;
+&lt;p dir="ltr"&gt;AI Registry builds on the Eclipse Foundation's experience operating&lt;a href="https://open-vsx.org/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Open VSX Registry&lt;/u&gt;&lt;/a&gt;, a vendor-neutral extension registry that has become critical shared infrastructure for a growing ecosystem of development tools, including many of today's leading AI-powered coding environments. AI Registry brings that same commitment to interoperability, developer choice and vendor-neutral governance to the rapidly evolving world of AI agents.&lt;/p&gt;
+&lt;p dir="ltr"&gt;AI Registry is also part of the Eclipse Foundation's growing ecosystem of complementary open source&amp;nbsp;&lt;a href="https://aieclipse.org/" rel="nofollow"&gt;&lt;u&gt;AI technologies&lt;/u&gt;&lt;/a&gt;. Together with Eclipse Theia and&amp;nbsp;&lt;a href="https://theia-ide.org/theia-ai/" rel="nofollow"&gt;&lt;u&gt;Theia AI&lt;/u&gt;&lt;/a&gt; for AI-enabled development environments, and&amp;nbsp;&lt;a href="https://enclave.eclipse.dev/" rel="nofollow"&gt;&lt;u&gt;Eclipse Enclave&lt;/u&gt;&lt;/a&gt; for running AI coding agents in isolated, policy-controlled environments, these projects support an increasingly integrated, open AI development stack. AI Registry also enables the discovery and approval of sandbox extensions for Eclipse Enclave.&lt;/p&gt;
+&lt;p dir="ltr"&gt;Other initiatives, including&amp;nbsp;&lt;a href="https://projects.eclipse.org/projects/technology.paneval" rel="nofollow"&gt;&lt;u&gt;Eclipse PanEval&lt;/u&gt;&lt;/a&gt; for evaluating AI model capabilities, safety and cybersecurity, and&amp;nbsp; the&lt;a href="https://aieclipse.org/sovereign-ai-foundation/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Sovereign AI Foundation&lt;/u&gt;&lt;/a&gt;, further demonstrate the Foundation's commitment to advancing open, interoperable AI technologies that give developers and organisations greater choice and control.&lt;br&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Industry Perspectives&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Organisations across the AI ecosystem are contributing to AI Registry in different ways, from publishing approvals and making AI components more discoverable to integrating registry capabilities directly into development tools.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;TypeFox&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“When we created Open VSX, the goal was shared, vendor-neutral infrastructure for editor extensions that any tool could build on. AI Registry carries that idea over to MCP servers, agent skills and other AI components. A developer who comes across the Eclipse Langium AI skills we develop at TypeFox can see where they come from and who stands behind them, across participating tools. And because we approve our skill collections as a whole, new skills are covered as soon as we publish them.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;Miro Spönemann, CEO, TypeFox&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;MOSAICO&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“In MOSAICO, AI agents collaborate with developers throughout the software lifecycle, making it essential to discover and integrate agents from different sources. AI Registry makes our agents available with ready-to-use deployment configurations, while MOSAICO tooling enables developers to discover agents, review their provenance and approvals, and orchestrate them into complex workflows. As agents increasingly work with other agents, this kind of transparency and interoperability becomes even more important.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;Massimo Tisi, Coordinator, MOSAICO Project&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;EclipseSource&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;"AI components are immensely powerful, but every MCP server, skill or plugin an agent uses is also a real security risk. They are spread across formats and tools, and they appear faster than any one organisation can review. At EclipseSource we publish and curate approvals, and Eclipse Theia lets developers install components directly from AI Registry, building on approvals from organisations they trust. That's why we believe in a federated model: no one can review everything, but together we can."&lt;/p&gt;
+&lt;p dir="ltr"&gt;Dr. Jonas Helming, CEO, EclipseSource&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;h3 dir="ltr"&gt;&lt;strong&gt;Explore AI Registry&lt;/strong&gt;&lt;/h3&gt;
+&lt;p dir="ltr"&gt;AI Registry is available in beta at&amp;nbsp;&lt;a href="http://ai-registry.org" rel="nofollow"&gt;&lt;u&gt;ai-registry.org&lt;/u&gt;&lt;/a&gt; where developers can explore AI components, review provenance and approval information, and find installation instructions for compatible tools.&lt;/p&gt;
+&lt;p dir="ltr"&gt;Released under the Eclipse Public License 2.0, AI Registry is developed openly. Its&lt;a href="https://github.com/eclipsefdn-ai-registry/ai-registry-core" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;GitHub repository&lt;/u&gt;&lt;/a&gt; provides access to the source code, schemas, and validation infrastructure. Developers, AI component publishers, tool providers, and organisations are invited to explore integration opportunities and contribute to the project's development.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;h2 dir="ltr"&gt;&lt;strong&gt;About AI Registry&lt;/strong&gt;&lt;/h2&gt;
+&lt;p dir="ltr"&gt;AI Registry is an open source, vendor-neutral service operated by the Eclipse Foundation that helps developers and organisations discover, inspect and manage trust in AI agent components. Supporting MCP servers, Agent Skills, Agent Plugins, A2A agents, and sandbox extensions, it brings together publisher information, provenance and independent approval decisions to enable informed, reusable trust decisions across AI tools and platforms. Building on the Open VSX ecosystem, AI Registry provides a shared discovery and trust layer while allowing publishers, tool providers, and organisations to retain control over their own components, products and policies. Learn more at&amp;nbsp;&lt;a href="http://ai-registry.org" rel="nofollow"&gt;&lt;u&gt;ai-registry.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Eclipse Foundation provides a global community of individuals and organisations with a vendor-neutral, business-friendly environment for open source collaboration and innovation. We host Adoptium, the Eclipse IDE, Jakarta EE, Open VSX, Software Defined Vehicle, and more than 450 high-impact open source projects. Headquartered in Brussels, Belgium, we are an international non-profit association supported by over 300 members. Our events, including&amp;nbsp;&lt;a href="https://www.ocxconf.org/event/403bffe2-15d8-49ac-af52-e2781b7296b3/summary" rel="nofollow"&gt;&lt;u&gt;Open Community Experience (OCX)&lt;/u&gt;&lt;/a&gt;, bring together developers, industry leaders, and researchers from around the world. To learn more, follow us on&amp;nbsp;&lt;a href="https://x.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;X&lt;/u&gt;&lt;/a&gt; and&amp;nbsp;&lt;a href="https://www.linkedin.com/company/eclipse-foundation" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Julia Rauch/Luca Myska&lt;/p&gt;
+&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
+&lt;p dir="ltr"&gt;80331 München&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+49 (89) 211 871 -43/ -52&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;&lt;/div&gt;
+      </description>
+  <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+    <dc:creator>Natalia Loungou</dc:creator>
+    <guid isPermaLink="false">44161 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>The Role of a Commercial OS Layer from Standards to Industrial Deployment</title>
+  <link>https://newsroom.eclipse.org/news/announcements/role-commercial-os-layer-standards-industrial-deployment</link>
+  <description>
+&lt;span&gt;The Role of a Commercial OS Layer from Standards to Industrial Deployment&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Amanda Abagima&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-01T08:23:30-05:00" title="Tuesday, December 1, 2026 - 08:23"&gt;Tue, 2026-12-01 08:23&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;This presentation explores how an open, commercial OS layer built on Oniro can accelerate IoT and industrial intelligent upgrading in Europe.&lt;/p&gt;
+&lt;p&gt;YanLinkOS delivers board-level adaptation and upgrades for IoT development boards, and combines NearLink (SparkLink) connectivity with on-device edge AI to provide complete solutions for industrial intelligent upgrading — connecting developers, partners, and industrial deployment through an open, scalable collaboration framework for Europe.&lt;/p&gt;
+&lt;p&gt;About the speaker:&lt;/p&gt;
+&lt;p&gt;Yan SUN is Co-Founder and Head of Europe &amp;amp; Finance at YanLink, a Paris-based technology company focused on NearLink, YanLinkOS, Oniro, edge AI, and industrial IoT. He leads European business development, customer engagement, ecosystem development, and company operations. His work includes developing partnerships and commercial models with European customers, representing YanLink at industry events and conferences, and promoting its technology and solutions across Europe. He focuses on turning innovative technologies into scalable products, solutions, and long-term business partnerships.&lt;/p&gt;
+&lt;p&gt;Join us!&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-image field--type-image field--label-above"&gt;
+    &lt;div class="field--label"&gt;Image&lt;/div&gt;
+          &lt;div class="field--items"&gt;
+              &lt;div class="field--item"&gt;  &lt;img loading="lazy" src="https://newsroom.eclipse.org/sites/default/files/news/Yan%20SUN.jpg" width="1600" height="900" alt class="img-responsive"&gt;
+
+&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://www.crowdcast.io/c/e175wvgofanh"&gt;https://www.crowdcast.io/c/e175wvgofanh&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 01 Dec 2026 13:23:30 +0000</pubDate>
+    <dc:creator>Amanda Abagima</dc:creator>
+    <guid isPermaLink="false">44157 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
   <title>Building Agent-Native Engineering Tools with Eclipse Theia</title>
   <link>https://newsroom.eclipse.org/news/announcements/building-agent-native-engineering-tools-eclipse-theia</link>
   <description>
@@ -353,273 +542,6 @@
   <pubDate>Tue, 13 Oct 2026 07:23:31 +0000</pubDate>
     <dc:creator>Jonas Helming</dc:creator>
     <guid isPermaLink="false">44080 at https://newsroom.eclipse.org</guid>
-    </item>
-<item>
-  <title>Eclipse Qrisp wins Quantum Effects Award 2026 for advancing quantum software development</title>
-  <link>https://newsroom.eclipse.org/news/announcements/eclipse-qrisp-wins-quantum-effects-award-2026-advancing-quantum-software</link>
-  <description>
-&lt;span&gt;Eclipse Qrisp wins Quantum Effects Award 2026 for advancing quantum software development&lt;/span&gt;
-
-&lt;span&gt;&lt;span&gt;Natalia Loungou&lt;/span&gt;&lt;/span&gt;
-
-&lt;span&gt;&lt;time datetime="2026-10-07T06:00:00-04:00" title="Wednesday, October 7, 2026 - 06:00"&gt;Wed, 2026-10-07 06:00&lt;/time&gt;
-&lt;/span&gt;
-
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS – 7 October 2026&lt;/strong&gt;&amp;nbsp;– The&lt;a href="https://eclipse.org" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced that&amp;nbsp;&lt;a href="https://qrisp.eu/index.html" rel="nofollow"&gt;&lt;u&gt;Eclipse Qrisp&lt;/u&gt;&lt;/a&gt;, an open source framework for high-level quantum programming initiated by&amp;nbsp;&lt;a href="https://www.fokus.fraunhofer.de/en.html" rel="nofollow"&gt;&lt;u&gt;Fraunhofer FOKUS&lt;/u&gt;&lt;/a&gt;, has won the&amp;nbsp;&lt;a href="https://www.messe-stuttgart.de/quantum-effects/en/programme/accompanying-programme/quantum-effects-award/" rel="nofollow"&gt;&lt;u&gt;Quantum Effects Award 2026&lt;/u&gt;&lt;/a&gt; in the Quantum Computing Software &amp;amp; Algorithms category.&lt;/p&gt;
-&lt;p dir="ltr"&gt;As quantum computing advances, one of the fundamental challenges is making increasingly sophisticated quantum systems practical to program. Developers often work close to the hardware level, constructing algorithms through individual quantum gates, circuits, and qubits.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Eclipse Qrisp moves quantum programming up the software stack. Built on Python, it enables developers to express complex quantum algorithms using familiar concepts such as variables, functions, and control flow, then compiles those programs into optimised quantum circuits for execution across different quantum computing environments.&lt;/p&gt;
-&lt;blockquote&gt;&lt;p dir="ltr"&gt;“Realizing the potential of quantum computing depends on making increasingly sophisticated systems practical to program,” said Michael Plagge, Chief Membership Officer at the Eclipse Foundation. “Developers should not have to think about every individual gate operation any more than modern software developers think about individual processor instructions. Eclipse Qrisp raises the level of abstraction, enabling developers to focus on the algorithm while the compiler manages much of the underlying complexity. This award is tremendous recognition for Fraunhofer FOKUS and the Eclipse Qrisp community.”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;The Quantum Effects Award recognises application-oriented innovation in quantum technologies. An international jury of experts from science, industry, technology transfer, and investment selected the 2026 winners based on innovation, application potential, feasibility, and collaboration between research and industry.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The award was presented at&amp;nbsp;&lt;a href="https://www.messe-stuttgart.de/quantum-effects/en/" rel="nofollow"&gt;&lt;u&gt;Quantum Effects,&lt;/u&gt;&lt;/a&gt; the international trade fair and conference for quantum technologies taking place 6-7 October 2026 at Messe Stuttgart, Germany.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h2 dir="ltr"&gt;&lt;strong&gt;Moving quantum programming up the software stack&lt;/strong&gt;&lt;/h2&gt;
-&lt;p dir="ltr"&gt;Qrisp abstracts much of the complexity of working directly with individual qubits and gates through higher-level constructs such as typed quantum variables, functions, automatic memory management, and control flow. Developers can focus more on what an algorithm should accomplish, while Qrisp handles much of the underlying circuit construction and quantum resource management.&lt;/p&gt;
-&lt;p dir="ltr"&gt;By preserving the higher-level structure of a program, Qrisp gives its compiler more information to optimise the resulting quantum circuits. The framework supports hybrid quantum-classical computing through JAX and can target different quantum computing backends, giving developers greater portability across hardware environments.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Qrisp’s ecosystem is expanding through integration with NVIDIA CUDA-Q, connecting its high-level programming model with CUDA-Q’s quantum simulation and hardware backends.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h2 dir="ltr"&gt;&lt;strong&gt;Building an open quantum software ecosystem&lt;/strong&gt;&lt;/h2&gt;
-&lt;p dir="ltr"&gt;As quantum hardware and software evolve rapidly, Qrisp provides an open, vendor-neutral platform for building quantum algorithms. Developed openly as an Eclipse Foundation project, it gives researchers, developers, hardware providers, and industry a common environment for collaboratively advancing high-level quantum programming across different hardware environments.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Eclipse Qrisp is also contributing to&amp;nbsp;&lt;a href="https://secqdevops.eu/" rel="nofollow"&gt;&lt;strong&gt;&lt;u&gt;SecQDevOps&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;, a Horizon Europe project exploring how security, testing, compliance, and DevOps practices can be integrated across quantum software and hardware development. Qrisp provides a high-level programming layer that can target different quantum computing backends, supporting this broader effort to make quantum software development more systematic, secure, and scalable.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Explore Eclipse Qrisp, try the framework, or contribute to the project at&lt;/strong&gt;&lt;a href="https://qrisp.eu/" rel="nofollow"&gt;&lt;strong&gt;&amp;nbsp;&lt;u&gt;qrisp.eu&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt; and&lt;/strong&gt;&lt;a href="https://github.com/eclipse-qrisp/Qrisp" rel="nofollow"&gt;&lt;strong&gt;&amp;nbsp;&lt;u&gt;GitHub&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;.&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Join the Eclipse Qrisp community for the first&amp;nbsp;&lt;strong&gt;Eclipse Qrisp Community Day&lt;/strong&gt; on 29 October 2026 at Fraunhofer FOKUS in Berlin.&amp;nbsp;We’re grateful to IQM for sponsoring the event and supporting the Eclipse Qrisp community. &lt;a href="https://qrisp.eu/general/community_day.html" rel="nofollow"&gt;&lt;strong&gt;&lt;u&gt;Learn more and register&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h3&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/h3&gt;
-&lt;p dir="ltr"&gt;The Eclipse Foundation provides a global community of individuals and organisations with a vendor-neutral, business-friendly environment for open source collaboration and innovation. We host Adoptium, the Eclipse IDE, Jakarta EE, Open VSX, Software Defined Vehicle, and more than 450 high-impact open source projects. Headquartered in Brussels, Belgium, we are an international non-profit association supported by over 300 members. Our events, including&amp;nbsp;&lt;a href="https://www.ocxconf.org/event/403bffe2-15d8-49ac-af52-e2781b7296b3/summary" rel="nofollow"&gt;&lt;u&gt;Open Community Experience (OCX)&lt;/u&gt;&lt;/a&gt;, bring together developers, industry leaders, and researchers from around the world. To learn more, follow us on&amp;nbsp;&lt;a href="https://x.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;X&lt;/u&gt;&lt;/a&gt; and&amp;nbsp;&lt;a href="https://www.linkedin.com/company/eclipse-foundation" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h4&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/h4&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Julia Rauch/Luca Myska&lt;/p&gt;
-&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
-&lt;p dir="ltr"&gt;80331 München&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+49 (89) 211 871 -43/ -52&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      </description>
-  <pubDate>Wed, 07 Oct 2026 10:00:00 +0000</pubDate>
-    <dc:creator>Natalia Loungou</dc:creator>
-    <guid isPermaLink="false">44073 at https://newsroom.eclipse.org</guid>
-    </item>
-<item>
-  <title>Eclipse Foundation Launches the Sovereign AI Foundation </title>
-  <link>https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-sovereign-ai-foundation</link>
-  <description>
-&lt;span&gt;Eclipse Foundation Launches the Sovereign AI Foundation &lt;/span&gt;
-
-&lt;span&gt;&lt;span&gt;Elspeth Tory&lt;/span&gt;&lt;/span&gt;
-
-&lt;span&gt;&lt;time datetime="2026-09-30T06:00:00-04:00" title="Wednesday, September 30, 2026 - 06:00"&gt;Wed, 2026-09-30 06:00&lt;/time&gt;
-&lt;/span&gt;
-
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p class="text-align-center" dir="ltr"&gt;&lt;em&gt;New vendor-neutral initiative brings together an initial community of 17 organisations to connect industry needs with open source AI projects and turn shared expertise into practical guidance for greater choice and control&lt;/em&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS – 30 September 2026&lt;/strong&gt;&amp;nbsp;– The&lt;a href="https://eclipse.org" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced the formation of the&lt;a href="https://aieclipse.org/sovereign-ai-foundation/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Sovereign AI Foundation&lt;/u&gt;&lt;/a&gt;, a vendor-neutral initiative that will help member organisations understand their AI dependencies, evaluate open source alternatives, and make more informed decisions about the technologies on which they rely.&lt;/p&gt;
-&lt;p dir="ltr"&gt;As AI moves from experimentation into critical operations and decision-making, control over the underlying technology is becoming a strategic business concern. Many organisations rely on models, platforms, and services they cannot fully inspect, adapt, or govern. That dependence can limit their ability to control where data is processed, choose which technologies to use, or change direction as costs, requirements, and provider terms evolve.&lt;/p&gt;
-&lt;p dir="ltr"&gt;“AI sovereignty is about preserving meaningful choice and control over the systems on which organisations depend,” said Mike Milinkovich, executive director of the Eclipse Foundation. “The Eclipse Foundation already hosts open source technologies that give organisations practical alternatives across the AI stack. The Sovereign AI Foundation will connect those projects with real industry requirements while giving members a neutral forum to compare experience, identify shared priorities, and accelerate adoption.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;AI sovereignty does not mean isolation, complete self-sufficiency, or rejecting proprietary technology. It means retaining the ability to understand, choose, adapt, and govern critical AI systems while preserving viable alternatives and the freedom to change direction.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Open source is central to achieving that goal. It can provide greater visibility into technology dependencies, more flexibility to adapt systems, and more choice in how AI is deployed. Combined with portability, operational expertise, and vendor-neutral governance, open technologies can help organisations reduce unnecessary dependency and retain greater control over their AI systems.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The Eclipse Foundation advances these goals in two complementary ways. Independently governed open source projects develop and maintain the technologies. The Sovereign AI Foundation brings member organisations together to identify shared requirements, evaluate relevant projects, contribute experience and expertise, and support adoption and community growth.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The initiative launches with 17 participating organisations spanning technology, industry, research, and the open source community: CEA LIST, EclipseSource, Engineering Ingegneria Informatica, Ericsson, Eurotech, Infosys, Kentyou, KU Leuven, Open Elements, Red Hat, Renesas Electronics, Robert Bosch, Thales, The IO Foundation, TypeFox, the University of York, and Vector Informatik. Additional organisations are in the process of joining, and all Eclipse Foundation member organisations are invited to participate.&lt;/p&gt;
-&lt;h3 dir="ltr"&gt;&lt;strong&gt;Connecting industry needs with open source AI projects&lt;/strong&gt;&lt;/h3&gt;
-&lt;p dir="ltr"&gt;The Sovereign AI Foundation will connect member priorities and real-world use cases with relevant projects across the Eclipse Foundation ecosystem. Members will be able to identify and evaluate technologies that address their needs, bring operational requirements and feedback to project communities, contribute expertise, and help drive adoption.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Relevant projects include&lt;a href="https://theia-ide.org/theia-ai/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Theia and Theia AI&lt;/u&gt;&lt;/a&gt; for AI-enabled developer tools;&lt;a href="https://projects.eclipse.org/projects/ecd.enclave" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Enclave&lt;/u&gt;&lt;/a&gt; for running AI coding agents in isolated, policy-controlled environments;&lt;a href="https://projects.eclipse.org/projects/technology.paneval" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse PanEval&lt;/u&gt;&lt;/a&gt; for evaluating model capability, safety, and cybersecurity; and&lt;a href="https://projects.eclipse.org/projects/technology.lmos" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse LMOS&lt;/u&gt;&lt;/a&gt; for developing and managing multi-agent systems. The&lt;a href="https://open-vsx.org/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Open VSX Registry&lt;/u&gt;&lt;/a&gt; provides vendor-neutral extension infrastructure for open source and AI-enabled development tools, with downloads approaching one billion per month. The Eclipse Foundation is also exploring a broader AI Registry for emerging components such as Model Context Protocol (MCP) servers, agent skills, and plugins.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Each project retains independent governance and control over its technical roadmap. By connecting organisations deploying AI with the communities building these technologies, the Sovereign AI Foundation will support a modular ecosystem in which projects can address different requirements, evolve independently, and work together where appropriate.&lt;/p&gt;
-&lt;h3 dir="ltr"&gt;&lt;strong&gt;From shared experience to practical guidance&lt;/strong&gt;&lt;/h3&gt;
-&lt;p dir="ltr"&gt;The Sovereign AI Foundation focuses on six areas:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Mapping real-world needs and use cases:&lt;/strong&gt; Building a shared view of how members are deploying, evaluating, and piloting open source AI.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Assessing technologies and dependencies:&lt;/strong&gt; Examining developments across models, evaluation frameworks, infrastructure, and agentic systems, as well as the dependencies they can create.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Evaluating relevant open source projects:&lt;/strong&gt; Assessing how projects align with member requirements and identifying opportunities for adoption, contribution, and collaboration.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Sharing experience and identifying common requirements:&lt;/strong&gt; Comparing lessons from real-world deployments and identifying needs that members and project communities can address together.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Developing practical resources:&lt;/strong&gt; Producing whitepapers, blueprints, landscape analyses, and reference materials that support better-informed AI decisions.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Translating research into action:&lt;/strong&gt; Turning findings from Eclipse Foundation research initiatives, including EU-funded projects, into insights that members can apply.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p dir="ltr"&gt;The Sovereign AI Foundation will focus on knowledge sharing, technology assessment, project evaluation, ecosystem coordination, and practical guidance. It will not develop software or specifications. Technical development will continue within Eclipse Foundation-governed projects, creating a feedback loop between the organisations deploying AI and the communities building the technologies they need.&lt;/p&gt;
-&lt;h3 dir="ltr"&gt;&lt;strong&gt;Supporting a broader open AI ecosystem&lt;/strong&gt;&lt;/h3&gt;
-&lt;p dir="ltr"&gt;The Sovereign AI Foundation is the member forum within the Eclipse Foundation’s broader AI ecosystem. Beyond the projects named above, the&lt;a href="https://aieclipse.org/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Foundation’s AI project portfolio&lt;/u&gt;&lt;/a&gt; spans deep learning, data and numerical computing, simulation, observability, cloud infrastructure, edge applications, and other areas. These projects benefit from established governance and shared legal, operational, security, and community support.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The Eclipse Foundation also supports practical skills development through its&lt;a href="https://aieclipse.org/ai-workshop/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;AI Coding Workshop series&lt;/u&gt;&lt;/a&gt;, which helps developers and engineering teams apply disciplined, cross-tool approaches to AI-assisted software development. Visit the workshop website for the latest schedule and registration information.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Together, these activities connect open technologies with the knowledge, experience, and practical skills organisations need to adopt and develop AI while preserving choice and control.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Eclipse Foundation member organisations are invited to join the Sovereign AI Foundation, share their requirements and experience, identify common priorities, and help build its first practical resources. Other organisations can explore Eclipse Foundation membership and participation at&lt;a href="https://aieclipse.org/sovereign-ai-foundation/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;sovereign-ai-foundation.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 dir="ltr"&gt;&lt;strong&gt;Member perspectives&lt;/strong&gt;&lt;/h3&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;CEA-List&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;“&lt;/strong&gt;Sovereign AI is essential to securing Europe’s technological independence and fostering collaborative innovation. Building on the success of our Aidge open-source ecosystem in enabling next-generation AI projects, CEA-List is committed to contributing to European initiatives that strengthen sovereign AI communities, such as SAIF.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;GOUY-PAILLER Cédric, Head of AI Program at CEA-List&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;EclipseSource&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“AI is changing how engineering tools are built and how engineers work with them. From our practical work building custom AI-native IDEs and engineering tools with our industry customers, as well as our contributions to open-source platforms such as Eclipse Theia, Theia AI, and Eclipse Enclave, we see a strong need for solutions that combine powerful AI capabilities with control, flexibility, and vendor neutrality. The Sovereign AI Foundation provides an important forum to bring real-world engineering requirements into the open-source ecosystem, align across organizations, and jointly shape technologies that can provide a reliable foundation for future AI-native engineering workflows.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Jonas Helming, CEO of EclipseSource.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Eurotech&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“At Eurotech, we enable AI to the edge, where it connects directly with physical systems and where security, reliability, and the ability to adapt over long lifecycles are essential. The Sovereign AI Foundation gives us a valuable forum to work with industry peers on practical strategies and measures that safeguard transparency and control over mission-critical technology relationships.”&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Robert Andres, Chief Marketing Officer at Eurotech.&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Infosys&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“As AI diffusion scales across the organisation, strategic Enterprise AI Autonomy will be key to ensure that the organisations are able to control and have autonomy in model usage, data &amp;amp; learning, and operational execution. We are excited to work with the Sovereign AI foundation in promoting open sourcing and autonomy across the AI ecosystem.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Rafee Tarafdar, Executive Vice President, CTO, Infosys&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Research Centre for Information Systems Engineering (LIRIS)&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“The dependency of economic, academic, and societal organisations on external services like AI keeps growing and is increasingly being considered a strategic problem related to sovereignty. This awareness goes beyond functional requirements and includes concerns such as trustworthiness and reliability, as well as the need for assurances on key issues like data confidentiality, availability, portability, compatibility, retaining control over economic cost, and avoiding vendor lock-in. In a simple equation, Trust equals Transparency times Control. In the work of the Sovereign AI Foundation, which aligns with the principles of open source development, both factors are actively being improved, ultimately leading to higher trustworthiness of key technology.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Dr. Dimitri Van Landuyt, Research Centre for Information Systems Engineering (LIRIS), Faculty of Business and Economics (FEB), KU Leuven, Belgium&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;TypeFox&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“Already, we’ve been impressed by the community that’s been put together, and the quality of the ideas and projects put forth. We’re more than excited to be involved as members of the Sovereign AI Foundation, and are looking forward to being a key part of this trailblazing effort.”&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Benjamin Wilson, Language Engineer, TypeFox&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 dir="ltr"&gt;&lt;strong&gt;About the Sovereign AI Foundation&lt;/strong&gt;&lt;/h2&gt;
-&lt;p dir="ltr"&gt;The Sovereign AI Foundation is an Eclipse Foundation initiative that provides a vendor-neutral forum for member organisations to navigate the open source AI landscape. Participants share knowledge and use cases, assess technologies and trends, and develop practical resources that support more informed AI decisions and greater transparency, interoperability, choice, and control. Learn more at&lt;a href="https://aieclipse.org/sovereign-ai-foundation/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;sovereign-ai-foundation.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;The Eclipse Foundation provides a global community of individuals and organisations with a vendor-neutral, business-friendly environment for open source collaboration and innovation. We host Adoptium, the Eclipse IDE, Jakarta EE, Open VSX, Software Defined Vehicle, and more than 450 high-impact open source projects. Headquartered in Brussels, Belgium, we are an international non-profit association supported by over 300 members. Our events, including&amp;nbsp;&lt;a href="https://www.ocxconf.org/event/403bffe2-15d8-49ac-af52-e2781b7296b3/summary" rel="nofollow"&gt;&lt;u&gt;Open Community Experience (OCX)&lt;/u&gt;&lt;/a&gt;, bring together developers, industry leaders, and researchers from around the world. To learn more, follow us on&amp;nbsp;&lt;a href="https://x.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;X&lt;/u&gt;&lt;/a&gt; and&amp;nbsp;&lt;a href="https://www.linkedin.com/company/eclipse-foundation" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Julia Rauch/Luca Myska&lt;/p&gt;
-&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
-&lt;p dir="ltr"&gt;80331 München&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+49 (89) 211 871 -43/ -52&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field--items"&gt;
-              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/ai" hreflang="en"&gt;AI&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-</description>
-  <pubDate>Wed, 30 Sep 2026 10:00:00 +0000</pubDate>
-    <dc:creator>Elspeth Tory</dc:creator>
-    <guid isPermaLink="false">44062 at https://newsroom.eclipse.org</guid>
-    </item>
-<item>
-  <title>Eclipse Foundation Releases Free Toolkit to Help SMEs Prepare for the EU Cyber Resilience Act</title>
-  <link>https://newsroom.eclipse.org/news/announcements/eclipse-foundation-releases-free-toolkit-help-smes-prepare-eu-cyber-resilience</link>
-  <description>
-&lt;span&gt;Eclipse Foundation Releases Free Toolkit to Help SMEs Prepare for the EU Cyber Resilience Act&lt;/span&gt;
-
-&lt;span&gt;&lt;span&gt;Natalia Loungou&lt;/span&gt;&lt;/span&gt;
-
-&lt;span&gt;&lt;time datetime="2026-09-10T07:00:00-04:00" title="Thursday, September 10, 2026 - 07:00"&gt;Thu, 2026-09-10 07:00&lt;/time&gt;
-&lt;/span&gt;
-
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS&amp;nbsp; – 10 September 2026&lt;/strong&gt;&amp;nbsp;– The&lt;a href="https://eclipse.org" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced the availability of a free, open source toolkit developed through the EU-funded&lt;a href="https://occtet.eu/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;OCCTET project&lt;/u&gt;&lt;/a&gt; to help small and medium-sized enterprises (SMEs) and open source projects prepare for the European Union’s Cyber Resilience Act (CRA).&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;The toolkit translates complex regulatory requirements into practical steps that organisations can incorporate into their software development and security processes. It helps them assess their readiness, identify which open source components are used in their products, manage vulnerabilities, and document how security risks are being addressed.&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;The release comes as the CRA’s first obligations take effect. Beginning 11 September 2026, manufacturers must report actively exploited vulnerabilities and severe incidents affecting the security of products with digital elements made available in the European Union. The CRA’s broader requirements will apply from 11 December 2027.&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Early use of the OCCTET self-assessment platform has identified a common challenge: many SMEs have security measures in place but lack the visibility, documentation, and consistent processes needed to demonstrate how software risks are being managed.&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;“For organisations with limited compliance resources, preparing for the CRA is a major undertaking,” said Mike Milinkovich, executive director of the Eclipse Foundation. “OCCTET makes that work more manageable by bringing together tools that help them understand their obligations, identify and address vulnerabilities, and maintain the records needed to support compliance.”&lt;/p&gt;
-&lt;h2&gt;A practical path from assessment to action&lt;/h2&gt;
-&lt;p dir="ltr"&gt;The OCCTET toolkit combines multiple services that support organisations from initial assessment through vulnerability management and documentation.&lt;/p&gt;
-&lt;p dir="ltr"&gt;SMEs and open source projects can now access and test the following services:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Assess readiness:&lt;/strong&gt; The&lt;a href="https://cra.occtet.eu" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;CRA Self-Assessment Portal&lt;/u&gt;&lt;/a&gt; helps SMEs understand how the CRA applies to them, evaluate their current readiness, and identify areas requiring attention. The free, guided assessment translates CRA provisions into structured questions, scoring, and practical recommendations.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Identify software components:&lt;/strong&gt;&lt;a href="https://ort-server.occtet.eu" rel="nofollow"&gt;&amp;nbsp;&lt;/a&gt;&lt;a href="https://projects.eclipse.org/projects/technology.apoapsis" rel="nofollow"&gt;&lt;u&gt;Eclipse Apoapsis&lt;/u&gt;&lt;/a&gt; (&lt;a href="https://ort-server.occtet.eu" rel="nofollow"&gt;&lt;u&gt;OCCTET instance&lt;/u&gt;&lt;/a&gt;) identifies open source components, dependencies, and licenses, based on the&amp;nbsp;&lt;a href="https://github.com/oss-review-toolkit/ort" rel="nofollow"&gt;&lt;u&gt;OSS Review Toolkit&lt;/u&gt;&lt;/a&gt; and known vulnerabilities. It can also generate a range of CRA-ready reports and compliance artefacts, including Software Bills of Materials (SBOMs), which provide a standardised inventory of the software components contained in a product.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Review findings and take action:&lt;/strong&gt;&lt;a href="https://curator.occtet.eu" rel="nofollow"&gt;&amp;nbsp;&lt;/a&gt;&lt;a href="https://github.com/Bitsea/Occtet-Curator" rel="nofollow"&gt;&lt;u&gt;Bitsea Curator&lt;/u&gt;&lt;/a&gt; (&lt;a href="https://curator.occtet.eu" rel="nofollow"&gt;&lt;u&gt;OCCTET instance&lt;/u&gt;&lt;/a&gt;) combines automated analysis with human review to help users verify software information, assess whether vulnerabilities affect their products, prioritise issues, and document their decisions. It also supports the creation of Vulnerability Exploitability eXchange (VEX) reports, which record whether a product is affected by a known vulnerability.&lt;/li&gt;
-&lt;li dir="ltr"&gt;&lt;strong&gt;Reuse shared software information:&lt;/strong&gt; The Federated OSS Assessment Database,&amp;nbsp;&lt;a href="https://public.vulnerablecode.io/" rel="nofollow"&gt;&lt;u&gt;vulnerablecode.io&lt;/u&gt;&lt;/a&gt;, provides information about open source packages, including their origins, licenses, security advisories, vulnerabilities, and reference SBOMs. Its public PurlDB demonstrator supports reference SBOM generation for more than 20 million packages, while its VulnerableCode integration connects vulnerability information with the software packages it affects.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p dir="ltr"&gt;The toolkit has been validated against complex, real-world software dependency scenarios across ten different technology ecosystems. Testing has included widely used open source projects, large-scale analysis of the Eclipse Foundation’s entire project portfolio, as well as a growing number of real-world SME use cases. This extensive validation demonstrates the toolkit’s ability to operate across diverse technologies, project sizes, and software supply chains.&lt;/p&gt;
-&lt;p dir="ltr"&gt;This testing has demonstrated its ability to analyse complex dependency structures, identify vulnerabilities, support human review, and monitor security issues over time.&lt;/p&gt;
-&lt;h2&gt;Get started with OCCTET&lt;/h2&gt;
-&lt;p dir="ltr"&gt;The Open Source Compliance: Comprehensive Techniques and Essential Tools (OCCTET) project brings together industry leaders, cybersecurity experts, SME representatives, and open source organisations to make software security and CRA preparation more accessible, transparent, and cost-effective.&lt;/p&gt;
-&lt;p dir="ltr"&gt;SMEs and open source projects can explore the toolkit and available resources at&lt;a href="https://occtet.eu/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;occtet.eu&lt;/u&gt;&lt;/a&gt;. Organisations interested in testing the services using real products and development workflows, and providing feedback to support their continued improvement, can visit the&lt;a href="https://occtet.eu/get-engaged/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;OCCTET Get Engaged page&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p dir="ltr"&gt;OCCTET complements the Eclipse Foundation’s broader work to help organisations and open source communities prepare for the CRA. Through the&lt;a href="https://orcwg.org/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Open Regulatory Compliance (ORC) Working Group&lt;/u&gt;&lt;/a&gt;, participants are developing community-driven specifications, guidance, training, and other resources to support CRA implementation across the open source ecosystem.&lt;/p&gt;
-&lt;p dir="ltr"&gt;These resources include the free&lt;a href="https://orcwg.org/training/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;ORC Learning Hub&lt;/u&gt;&lt;/a&gt;, which provides practical, role-specific training to help open source developers, maintainers, project stewards, product teams, and security and compliance professionals understand how the CRA applies to their work and put its requirements into practice.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The community also comes together through&amp;nbsp;&lt;a href="https://codeandcompliance.orcwg.org/" rel="nofollow"&gt;&lt;u&gt;Code &amp;amp; Compliance&lt;/u&gt;&lt;/a&gt;, the flagship ORC event for open source developers, project stewards, legal and compliance professionals, policymakers, and industry leaders. The next event takes place on 27 October 2026 in Brussels, providing a forum to exchange experiences, share practical guidance, and explore&amp;nbsp; how the CRA and other emerging digital regulations are affecting the open source ecosystem.&lt;a href="https://luma.com/orc1026" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;Register now to join the discussion&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 dir="ltr"&gt;About the OCCTET Project&lt;/h3&gt;
-&lt;p dir="ltr"&gt;Open Source Compliance: Comprehensive Techniques and Essential Tools (OCCTET) is an EU-funded initiative focused on helping SMEs and open source projects navigate cybersecurity and compliance requirements under the Cyber Resilience Act. Coordinated by the Eclipse Foundation, the project is developing an integrated suite of free, open source tools for readiness assessment, software dependency analysis, vulnerability management, SBOM generation, and compliance documentation.&lt;/p&gt;
-&lt;p dir="ltr"&gt;The OCCTET project has received funding from the Digital Europe Programme under grant agreement No. 101190474. The content does not necessarily reflect the views of the European Commission. The European Commission is not liable for any use that may be made of the information contained herein.&lt;/p&gt;
-&lt;p dir="ltr"&gt;Learn more at&lt;a href="https://occtet.eu/" rel="nofollow"&gt;&amp;nbsp;&lt;u&gt;occtet.eu&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;h3&gt;About the Eclipse Foundation&lt;/h3&gt;
-&lt;p dir="ltr"&gt;The Eclipse Foundation provides a global community of individuals and organisations with a vendor-neutral, business-friendly environment for open source collaboration and innovation. We host Adoptium, the Eclipse IDE, Jakarta EE, Open VSX, Software Defined Vehicle, and more than 450 high-impact open source projects. Headquartered in Brussels, Belgium, we are an international non-profit association supported by over 300 members. Our events, including&amp;nbsp;&lt;a href="https://www.ocxconf.org/event/403bffe2-15d8-49ac-af52-e2781b7296b3/summary" rel="nofollow"&gt;&lt;u&gt;Open Community Experience (OCX)&lt;/u&gt;&lt;/a&gt;, bring together developers, industry leaders, and researchers from around the world. To learn more, follow us on&amp;nbsp;&lt;a href="https://x.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;X&lt;/u&gt;&lt;/a&gt; and&amp;nbsp;&lt;a href="https://www.linkedin.com/company/eclipse-foundation" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;h4&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/h4&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Julia Rauch/Luca Myska&lt;/p&gt;
-&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
-&lt;p dir="ltr"&gt;80331 München&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+49 (89) 211 871 -43/ -52&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
-&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field--items"&gt;
-              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/cyber-resilience-act" hreflang="en"&gt;cyber resilience act&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-</description>
-  <pubDate>Thu, 10 Sep 2026 11:00:00 +0000</pubDate>
-    <dc:creator>Natalia Loungou</dc:creator>
-    <guid isPermaLink="false">44033 at https://newsroom.eclipse.org</guid>
-    </item>
-<item>
-  <title>Eclipse Theia 1.75 Released</title>
-  <link>https://newsroom.eclipse.org/news/announcements/eclipse-theia-175-released</link>
-  <description>
-&lt;span&gt;Eclipse Theia 1.75 Released&lt;/span&gt;
-
-&lt;span&gt;&lt;span&gt;Jonas Helming&lt;/span&gt;&lt;/span&gt;
-
-&lt;span&gt;&lt;time datetime="2026-09-10T03:05:36-04:00" title="Thursday, September 10, 2026 - 03:05"&gt;Thu, 2026-09-10 03:05&lt;/time&gt;
-&lt;/span&gt;
-
-            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;Eclipse Theia 1.75 adds major new AI capabilities including Agent Plugins, agent Memory, and MCP Apps with interactive UI directly in chat. The release also brings a unified AI configuration experience, SCM improvements, faster startup, updated platform technologies, and dozens of additional enhancements - well worth a look at the full release notes.&lt;/p&gt;&lt;/div&gt;
-      
-  &lt;div class="field field--name-field-news-image field--type-image field--label-above"&gt;
-    &lt;div class="field--label"&gt;Image&lt;/div&gt;
-          &lt;div class="field--items"&gt;
-              &lt;div class="field--item"&gt;  &lt;img loading="lazy" src="https://newsroom.eclipse.org/sites/default/files/news/theia175.png" width="1254" height="1254" alt class="img-responsive"&gt;
-
-&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
-    &lt;div class="field--label"&gt;URL&lt;/div&gt;
-              &lt;div class="field--item"&gt;&lt;a href="https://eclipsesource.com/blogs/2026/09/10/eclipse-theia-1-75-release-news-and-noteworthy/"&gt;https://eclipsesource.com/blogs/2026/09/10/eclipse-theia-1-75-release-news-and-…&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field--items"&gt;
-              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/theia" hreflang="en"&gt;theia&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/theia-ide" hreflang="en"&gt;theia ide&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/eclipse-theia" hreflang="en"&gt;Eclipse Theia&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/cloud-dev-tools" hreflang="en"&gt;cloud dev tools&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/ai" hreflang="en"&gt;AI&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-</description>
-  <pubDate>Thu, 10 Sep 2026 07:05:36 +0000</pubDate>
-    <dc:creator>Jonas Helming</dc:creator>
-    <guid isPermaLink="false">44032 at https://newsroom.eclipse.org</guid>
     </item>
 
   </channel>
