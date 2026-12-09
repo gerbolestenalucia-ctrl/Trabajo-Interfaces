@@ -1,0 +1,33 @@
+package app;
+
+import java.awt.Color;
+import java.awt.Graphics2D;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel{
+	
+	private Ventana2 panelActividades;
+	
+	public Ventana3(Ventana2 panelActividades){
+		this.panelActividades = panelActividades;
+		
+		//opcion a
+		protected void paintComponent(Graphics2D g) {
+			super.paintComponent(g);
+			
+			g.setColor(new Color(45, 120, 200));
+			g.drawRoundRect(40, 35, 140, 71, 25, 25);
+			g.fillRoundRect(210, 35, 140, 70, 25, 25);
+		}
+		
+		//opcion b
+		
+	}
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

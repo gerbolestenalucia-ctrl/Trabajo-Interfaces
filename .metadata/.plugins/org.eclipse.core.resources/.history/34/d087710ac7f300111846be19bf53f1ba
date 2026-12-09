@@ -1,0 +1,38 @@
+package app;
+
+import java.awt.Graphics;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel {
+
+    public int yoga = 0;
+    public int spinning = 0;
+    public int pilates = 0;
+    public int crossfit = 0;
+    public int zumba = 0;
+    public int natacion = 0;
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+
+        g.drawString("Yoga", 50, 65);
+        g.fillRect(150, 50, yoga * 20, 20);
+
+        g.drawString("Spinning", 50, 105);
+        g.fillRect(150, 90, spinning * 20, 20);
+
+        g.drawString("Pilates", 50, 145);
+        g.fillRect(150, 130, pilates * 20, 20);
+
+        g.drawString("CrossFit", 50, 185);
+        g.fillRect(150, 170, crossfit * 20, 20);
+
+        g.drawString("Zumba", 50, 225);
+        g.fillRect(150, 210, zumba * 20, 20);
+
+        g.drawString("Natación", 50, 265);
+        g.fillRect(150, 250, natacion * 20, 20);
+    }
+}

@@ -1,0 +1,75 @@
+package app;
+
+import java.awt.Color;
+import java.awt.Graphics2D;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel{
+	
+	private Ventana2 panelActividades;
+	
+	public Ventana3(Ventana2 panelActividades){
+		this.panelActividades = panelActividades;
+	}	
+		//opcion a
+	protected void paintComponent(Graphics2D g) {
+		super.paintComponent(g);
+		
+		g.setColor(Color.BLACK);
+		
+		String[] dias = {"Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"};
+		int[] reservas = {
+                2, 5, 3, 7, 4, 6, 8
+        };
+
+        int[] x = {
+                60, 130, 200, 270,
+                340, 410, 480
+        };
+
+        // Ejes
+        g.drawLine(40, 300, 550, 300);
+        g.drawLine(40, 50, 40, 300);
+
+        for (int i = 0; i < reservas.length; i++) {
+
+            int y = 300 - reservas[i] * 25;
+
+            // pelota
+            g.setColor(Color.BLUE);
+            g.fillOval(x[i] - 10, y - 10, 20, 20);
+
+            // numero de reservas
+            g.setColor(Color.BLACK);
+            g.drawString(String.valueOf(reservas[i]), x[i] - 5, y - 15);
+
+            // día
+            g.drawString(dias[i], x[i] - 10, 320);
+
+            // línea que une puntos
+            if (i > 0) {
+
+                int yAnterior = 300 - reservas[i - 1] * 25;
+
+                g.drawLine(
+                        x[i - 1],
+                        yAnterior,
+                        x[i],
+                        y
+                );
+            }
+        }
+    }
+	}
+		
+		
+		//opcion b
+		
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

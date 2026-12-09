@@ -2,12 +2,23 @@
 <section name="Workbench">
 	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
 		<item value="false" key="isRegEx"/>
-		<item value="modelo.addRow" key="selection"/>
+		<item value="JPanel" key="selection"/>
 		<item value="false" key="casesensitive"/>
 		<item value="false" key="incremental"/>
 		<item value="true" key="wrap"/>
 		<item value="false" key="wholeword"/>
 		<list key="findhistory">
+			<item value="jPAnelpri"/>
+			<item value="jPAnel"/>
+			<item value="scrollR"/>
+			<item value="scroll"/>
+			<item value="s"/>
+			<item value="joption"/>
+			<item value="btnRe"/>
+			<item value="btnRe "/>
+			<item value="getText"/>
+			<item value="trim"/>
+			<item value="button"/>
 			<item value="modelo.addRow"/>
 			<item value="value"/>
 			<item value="setLayout"/>

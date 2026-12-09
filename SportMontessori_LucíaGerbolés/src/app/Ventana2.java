@@ -16,6 +16,7 @@ import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 import javax.swing.JTable;
 import javax.swing.JTextField;
+import javax.swing.table.DefaultTableModel;
 
 public class Ventana2 extends JPanel{
 	private JComboBox<String> cmbSocioExiste;
@@ -23,10 +24,22 @@ public class Ventana2 extends JPanel{
 	private JComboBox<String> cmbDia;
 	private JTextField txtPlazas;
 	
-	public Ventana2() {
+	private JTable tablaReservas;
+	private DefaultTableModel modeloReservas;
+	
+	private int aforoYoga = 20;
+	private int aforoSpinning = 10;
+	private int aforoPilates = 15;
+	private int aforoCrossFit = 30;
+	private int aforoZumba = 45;
+	private int aforoNatacion = 55;
+	
+	private static Ventana3 panelGraficas;
+	
+	public Ventana2(Ventana3 panelGraficas) {
+	    this.panelGraficas = panelGraficas;
         //catalogo de actividades
         JPanel panel = new JPanel(new GridBagLayout());
-        //setLayout(new BorderLayout());
 
         GridBagConstraints c = new GridBagConstraints();
         c.insets = new Insets(5, 5, 5, 5);
@@ -38,21 +51,25 @@ public class Ventana2 extends JPanel{
         		{"Yoga", "20"},
         		{"Spinning", "10"},
         		{"Pilates", "15"},
-        		{"CrossFit", "30"}
+        		{"CrossFit", "30"},
+        		{"Zumba", "45"},
+        		{"Natación", "55"}
         };
         
         JTable tabla = new JTable(filas, columnas);
         tabla.setRowHeight(25);
 
         JScrollPane scrollTabla = new JScrollPane(tabla);
-        //add(scrollTabla, BorderLayout.CENTER);
         
         setLayout(new BorderLayout());
 
         JPanel panelPrincipal = new JPanel(new BorderLayout());
+        JPanel panelAbajo = new JPanel(new BorderLayout());
+
+        panelAbajo.add(panel, BorderLayout.NORTH);
 
         panelPrincipal.add(scrollTabla, BorderLayout.CENTER);
-        panelPrincipal.add(panel, BorderLayout.SOUTH);
+        panelPrincipal.add(panelAbajo, BorderLayout.SOUTH);
 
         add(panelPrincipal, BorderLayout.CENTER);
         
@@ -72,7 +89,7 @@ public class Ventana2 extends JPanel{
         c.gridy = 1;
         panel.add(new JLabel("Actividad:"), c);
 
-        String[] actividades = {"Yoga", "Spinning", "Pilates", "CrossFit"};
+        String[] actividades = {"", "Yoga", "Spinning", "Pilates", "CrossFit", "Zumba", "Natación"};
         cmbActividad = new JComboBox<>(actividades);
 
         c.gridx = 1;
@@ -83,8 +100,7 @@ public class Ventana2 extends JPanel{
         c.gridy = 2;
         panel.add(new JLabel("Día:"), c);
 
-        String[] dias = {"Lunes", "Martes", "Miércoles", "Jueves", "Viernes",
-                "Sábado", "Domingo"};
+        String[] dias = {"", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"};
         cmbDia = new JComboBox<>(dias);
         
         c.gridx = 1;
@@ -107,6 +123,19 @@ public class Ventana2 extends JPanel{
         c.gridwidth = 2;
         panel.add(btnReservar, c);
         
+        String[] columnasReserva = {
+        	    "Socio",
+        	    "Actividad",
+        	    "Día",
+        	    "Plazas"
+        	};
+        
+        modeloReservas = new DefaultTableModel(columnasReserva, 0);
+        tablaReservas = new JTable(modeloReservas);
+        
+        JScrollPane scrollReservas = new JScrollPane(tablaReservas);
+        panelAbajo.add(scrollReservas, BorderLayout.CENTER);
+        
         btnReservar.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
@@ -115,29 +144,73 @@ public class Ventana2 extends JPanel{
                 String dia = cmbDia.getSelectedItem().toString();
                 String plazas = txtPlazas.getText();
 
-                int aforoMaximo = 0;
+                int plazasSolicitadas = Integer.parseInt(plazas);
+                
                 switch (actividad) {
                     case "Yoga":
-                        aforoMaximo = 20;
+                        if(plazasSolicitadas > aforoYoga) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de Yoga");
+                            return;
+                        }
+                        aforoYoga -= plazasSolicitadas;
+                        panelGraficas.yoga++;
                         break;
                     case "Spinning":
-                        aforoMaximo = 10;
+                    	if(plazasSolicitadas > aforoSpinning) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de Spinning");
+                            return;
+                        }
+                    	aforoSpinning -= plazasSolicitadas;
+                        panelGraficas.spinning++;
                         break;
                     case "Pilates":
-                        aforoMaximo = 15;
+                    	if(plazasSolicitadas > aforoPilates) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de Pilates");
+                            return;
+                        }
+                    	aforoPilates -= plazasSolicitadas;
+                        panelGraficas.pilates++;
                         break;
                     case "CrossFit":
-                        aforoMaximo = 30;
+                    	if(plazasSolicitadas > aforoCrossFit) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de CrossFit");
+                            return;
+                        }
+                    	aforoCrossFit -= plazasSolicitadas;
+                        panelGraficas.crossfit++;
                         break;
+                    case "Zumba":
+                    	if(plazasSolicitadas > aforoZumba) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de Zumba");
+                            return;
+                        }
+                    	aforoZumba -= plazasSolicitadas;
+                    	panelGraficas.zumba++;
+                    	break;
+                    case "Natación":
+                    	if(plazasSolicitadas > aforoNatacion) {
+                        	JOptionPane.showMessageDialog(Ventana2.this,
+                                    "Superas las plazas de la actividad de Natación");
+                            return;
+                        }
+                    	aforoNatacion -= plazasSolicitadas;
+                    	panelGraficas.natacion++;
+                    	break;
                 }
-
-                int plazasSolicitadas = Integer.parseInt(plazas);
-                if (plazasSolicitadas > aforoMaximo) {
-                    JOptionPane.showMessageDialog(Ventana2.this,
-                            "No hay plazas suficientes para esa actividad");
-                    return;
-                }
-
+                panelGraficas.repaint();
+                
+                modeloReservas.addRow(new Object[] {
+                	    socio,
+                	    actividad,
+                	    dia,
+                	    plazas
+                	});
+                
                 JOptionPane.showMessageDialog(
                         Ventana2.this,
                         "Reserva realizada\n\n"
@@ -147,14 +220,82 @@ public class Ventana2 extends JPanel{
                         + "\nPlazas: " + plazas);
             }
         });
+        
+        JButton btnEliminarReserva = new JButton("Eliminar reserva");
+        c.gridx = 1;
+        c.gridy = 4;
+        panel.add(btnEliminarReserva, c);
+
+        btnEliminarReserva.addActionListener(new ActionListener() {
+
+            @Override
+            public void actionPerformed(ActionEvent e) {
+        	 int fila = tablaReservas.getSelectedRow();
+
+        	    if(fila == -1) {
+        	        JOptionPane.showMessageDialog(
+        	                Ventana2.this,
+        	                "Selecciona una reserva");
+        	        return;
+        	    }
+
+                String actividad = cmbActividad.getSelectedItem().toString();
+
+                switch (actividad) {
+                case "Yoga":
+                    if(panelGraficas.yoga > 0)
+                        panelGraficas.yoga--;
+                    break;
+                case "Spinning":
+                    if(panelGraficas.spinning > 0)
+                        panelGraficas.spinning--;
+                    break;
+                case "Pilates":
+                    if(panelGraficas.pilates > 0)
+                        panelGraficas.pilates--;
+                    break;
+                case "CrossFit":
+                    if(panelGraficas.crossfit > 0)
+                        panelGraficas.crossfit--;
+                    break;
+                case "Zumba":
+                    if(panelGraficas.zumba > 0)
+                        panelGraficas.zumba--;
+                    break;
+                case "Natación":
+                    if(panelGraficas.natacion > 0)
+                        panelGraficas.natacion--;
+                    break;
+                }
+
+                panelGraficas.repaint();
+
+                JOptionPane.showMessageDialog(
+                    Ventana2.this,
+                    "Reserva eliminada");
+            }
+        });
 	}
 	
 	public void añadirSocio(String nombre, String apellidos) {
         cmbSocioExiste.addItem(nombre + " " + apellidos);
     }
 	
+	public void modificarSocio(String nombreAntiguo, String apellidosAntiguos, String nombreNuevo, String apellidosNuevos) {
+		String socioAntiguo = nombreAntiguo + " " + apellidosAntiguos;
+		String socioNuevo = nombreNuevo + " " + apellidosNuevos;
+		for(int i = 0; i < cmbSocioExiste.getItemCount(); i++) {
+			cmbSocioExiste.removeItemAt(i);
+			cmbSocioExiste.insertItemAt(socioNuevo, i);
+		}
+	}
+	
+	public void eliminarSocio(String nombre, String apellidos) {
+        cmbSocioExiste.removeItem(nombre + " " + apellidos);
+    }
+	
 	public static void main(String[] args) {
-	        Ventana2 ventana = new Ventana2();
+	        Ventana2 ventana = new Ventana2(panelGraficas);
 	        ventana.setVisible(true);
 	}
 }

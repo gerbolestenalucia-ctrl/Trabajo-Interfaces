@@ -1,0 +1,30 @@
+package app;
+
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel{
+	
+	private Ventana2 panelActividades;
+	
+	public Ventana3(Ventana2 panelActividades){
+		this.panelActividades = panelActividades;
+		
+		//opcion a
+		protected void paintComponent(Graphics g) {
+			super.paintComponent(g);
+			
+		}
+		
+		//opcion b
+		
+	}
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

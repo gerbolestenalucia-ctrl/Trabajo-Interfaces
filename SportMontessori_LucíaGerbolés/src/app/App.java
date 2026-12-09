@@ -21,10 +21,11 @@ public class App {
 	
 	//Ventana1 panelSocios = new Ventana1();
 	//Ventana2 panelActividades = new Ventana2();
-	Ventana2 panelActividades = new Ventana2();
+	Ventana3 panelGraficas= new Ventana3();
+	Ventana2 panelActividades = new Ventana2(panelGraficas);
 	Ventana1 panelSocios = new Ventana1(panelActividades);
 	
-	Ventana3 panelGraficas= new Ventana3();
+	
 	Ventana4 panelOcupacion= new Ventana4();
 
 	panel.addTab("Gestion de socios", panelSocios);

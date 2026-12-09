@@ -1,0 +1,46 @@
+
+package app;
+
+import javax.swing.*;
+import java.awt.*;
+import java.util.Map;
+
+public class PanelGrafica extends JPanel {
+
+    private Map<String, Integer> datos;
+
+    public PanelGrafica(Map<String, Integer> datos) {
+        this.datos = datos;
+        setPreferredSize(new Dimension(600, 400));
+    }
+
+    public void actualizarDatos(Map<String, Integer> datos) {
+        this.datos = datos;
+        repaint();
+    }
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+
+        Graphics2D g2 = (Graphics2D) g;
+
+        int y = 50;
+
+        for (String actividad : datos.keySet()) {
+
+            int reservas = datos.get(actividad);
+
+            g2.drawString(actividad, 20, y + 15);
+
+            g2.setColor(Color.BLUE);
+            g2.fillRect(120, y, reservas * 20, 25);
+
+            g2.setColor(Color.BLACK);
+            g2.drawString(String.valueOf(reservas),
+                    130 + reservas * 20, y + 15);
+
+            y += 50;
+        }
+    }
+}

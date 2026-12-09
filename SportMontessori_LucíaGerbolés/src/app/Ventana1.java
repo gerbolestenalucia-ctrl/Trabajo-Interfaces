@@ -31,7 +31,7 @@ public class Ventana1 extends JPanel{
     private JTable tabla;
     private DefaultTableModel modelo;
     
-    private Ventana2 panelActividades;
+    private static Ventana2 panelActividades;
  
     public Ventana1(Ventana2 panelActividades) {
         this.panelActividades = panelActividades;
@@ -136,10 +136,10 @@ public class Ventana1 extends JPanel{
                     return;
                 }
             	
-                String nombre = txtNombre.getText().trim();
-                String apellidos = txtApellidos.getText().trim();
-                String telefono = txtTelefono.getText().trim();
-                String edad = txtEdad.getText().trim();
+                String nombre = txtNombre.getText().toString();
+                String apellidos = txtApellidos.getText().toString();
+                String telefono = txtTelefono.getText().toString();
+                String edad = txtEdad.getText().toString();
                 String cuotas = cmbCuota.getSelectedItem().toString();
                 
                 if (socioDuplicado(nombre, apellidos, telefono)) {
@@ -185,10 +185,13 @@ public class Ventana1 extends JPanel{
                     mostrarAviso("Selecciona un socio que quieras modificar");
                     return;
                 }
-                String nombre = txtNombre.getText().trim();
-                String apellidos = txtApellidos.getText().trim();
-                String telefono = txtTelefono.getText().trim();
-                String edad = txtEdad.getText().trim();
+                String nombreAntiguo = modelo.getValueAt(fila, 0).toString();
+                String apellidosAntiguos = modelo.getValueAt(fila, 1).toString();
+                
+                String nombre = txtNombre.getText().toString();
+                String apellidos = txtApellidos.getText().toString();
+                String telefono = txtTelefono.getText().toString();
+                String edad = txtEdad.getText().toString();
                 String cuotas = (String) cmbCuota.getSelectedItem();
 
                 modelo.setValueAt(nombre, fila, 0);
@@ -196,6 +199,8 @@ public class Ventana1 extends JPanel{
                 modelo.setValueAt(telefono, fila, 2);
                 modelo.setValueAt(edad, fila, 3);
                 modelo.setValueAt(cuotas, fila, 4);
+                
+                panelActividades.modificarSocio(nombreAntiguo, apellidosAntiguos, nombre, apellidos);
             }
         });
         
@@ -217,6 +222,7 @@ public class Ventana1 extends JPanel{
 	                return;
 	            }
 	            String nombre = modelo.getValueAt(fila, 0).toString();
+	            String apellidos = modelo.getValueAt(fila, 1).toString();
 
 	            int respuesta = JOptionPane.showConfirmDialog(
 	                    Ventana1.this,
@@ -235,7 +241,7 @@ public class Ventana1 extends JPanel{
 	                cmbCuota.setSelectedIndex(0);
 	                txtNombre.requestFocusInWindow();
 	            }
-
+	            panelActividades.eliminarSocio(nombre, apellidos);
             }
         });
     }
@@ -263,11 +269,11 @@ public class Ventana1 extends JPanel{
     }
     
     private boolean comprobarCampos() {
-    	String nombre = txtNombre.getText().trim();
-        String apellidos = txtApellidos.getText().trim();
-        String telefono = txtTelefono.getText().trim();
-        String edad = txtEdad.getText().trim();
-        String cuotas = (String) cmbCuota.getSelectedItem();
+    	String nombre = txtNombre.getText().toString();
+        String apellidos = txtApellidos.getText().toString();
+        String telefono = txtTelefono.getText().toString();
+        String edad = txtEdad.getText().toString();
+        String cuotas = cmbCuota.getSelectedItem().toString();
 
         if (nombre.isEmpty()) {
             mostrarAviso("Escribe el nombre del socio");
@@ -308,9 +314,7 @@ public class Ventana1 extends JPanel{
     }
     
  
-    public static void main(String[] args) {
-    	Ventana2 panelActividades = new Ventana2();
-    	
+    public static void main(String[] args) {	
         Ventana1 ventana = new Ventana1(panelActividades);
         ventana.setVisible(true);
     }
