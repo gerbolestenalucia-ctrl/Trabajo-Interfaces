@@ -63,15 +63,12 @@ public class Ventana2 extends JPanel{
         
         setLayout(new BorderLayout());
 
-        JPanel panelPrincipal = new JPanel(new BorderLayout());
-        JPanel panelAbajo = new JPanel(new BorderLayout());
+        add(scrollTabla, BorderLayout.NORTH);
 
-        panelAbajo.add(panel, BorderLayout.NORTH);
-
-        panelPrincipal.add(scrollTabla, BorderLayout.CENTER);
-        panelPrincipal.add(panelAbajo, BorderLayout.SOUTH);
-
-        add(panelPrincipal, BorderLayout.CENTER);
+        JPanel centro = new JPanel(new BorderLayout());
+        centro.add(panel, BorderLayout.NORTH);
+        
+        add(centro, BorderLayout.CENTER);
         
         //formulario de reserva
         //Socio
@@ -134,7 +131,7 @@ public class Ventana2 extends JPanel{
         tablaReservas = new JTable(modeloReservas);
         
         JScrollPane scrollReservas = new JScrollPane(tablaReservas);
-        panelAbajo.add(scrollReservas, BorderLayout.CENTER);
+        centro.add(scrollReservas, BorderLayout.CENTER);
         
         btnReservar.addActionListener(new ActionListener() {
             @Override
@@ -231,7 +228,7 @@ public class Ventana2 extends JPanel{
             @Override
             public void actionPerformed(ActionEvent e) {
         	 int fila = tablaReservas.getSelectedRow();
-
+        	 
         	    if(fila == -1) {
         	        JOptionPane.showMessageDialog(
         	                Ventana2.this,
@@ -239,36 +236,50 @@ public class Ventana2 extends JPanel{
         	        return;
         	    }
 
-                String actividad = cmbActividad.getSelectedItem().toString();
+        	    String actividad = modeloReservas.getValueAt(fila, 1).toString();
+           	 	int plazas = Integer.parseInt(modeloReservas.getValueAt(fila, 3).toString());
 
                 switch (actividad) {
                 case "Yoga":
                     if(panelGraficas.yoga > 0)
                         panelGraficas.yoga--;
+                    
+                    aforoYoga += plazas;
                     break;
                 case "Spinning":
                     if(panelGraficas.spinning > 0)
                         panelGraficas.spinning--;
+                    
+                    aforoSpinning += plazas;
                     break;
                 case "Pilates":
                     if(panelGraficas.pilates > 0)
                         panelGraficas.pilates--;
+                    
+                    aforoPilates += plazas;
                     break;
                 case "CrossFit":
                     if(panelGraficas.crossfit > 0)
                         panelGraficas.crossfit--;
+                    
+                    aforoCrossFit += plazas;
                     break;
                 case "Zumba":
                     if(panelGraficas.zumba > 0)
                         panelGraficas.zumba--;
+                    
+                    aforoZumba += plazas;
                     break;
                 case "Natación":
                     if(panelGraficas.natacion > 0)
                         panelGraficas.natacion--;
+                    
+                    aforoNatacion += plazas;
                     break;
                 }
 
                 panelGraficas.repaint();
+                modeloReservas.removeRow(fila);
 
                 JOptionPane.showMessageDialog(
                     Ventana2.this,

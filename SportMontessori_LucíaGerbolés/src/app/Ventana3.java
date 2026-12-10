@@ -50,5 +50,13 @@ public class Ventana3 extends JPanel {
         g2.drawString("CrossFit", 25, 213);
         g2.drawString("Zumba", 25, 263);
         g2.drawString("Natación", 25, 313);
+        
+         								//x	 //y		
+        g2.drawString("Total: " + yoga, 250, 63);
+        g2.drawString("Total: " + spinning, 250, 113);
+        g2.drawString("Total: " + pilates, 250, 163);
+        g2.drawString("Total: " + crossfit, 250, 213);
+        g2.drawString("Total: " + zumba, 250, 263);
+        g2.drawString("Total: " + natacion, 250, 313);
     }
 }

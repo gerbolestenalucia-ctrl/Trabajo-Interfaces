@@ -11,7 +11,7 @@ public class App {
 	public static void main(String[] args) {
 		
 	JFrame ventanaPrincipal = new JFrame("Ventana Principal");
-	ventanaPrincipal.setSize(900,600);
+	ventanaPrincipal.setSize(1200,900);
 	ventanaPrincipal.setLayout(new BorderLayout());
 	ventanaPrincipal.setLocationRelativeTo(null);
 	ventanaPrincipal.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
