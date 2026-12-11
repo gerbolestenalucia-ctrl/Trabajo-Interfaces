@@ -1,0 +1,124 @@
+package app;
+
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.GridBagConstraints;
+import java.awt.GridBagLayout;
+import java.awt.Insets;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+import javax.swing.JComboBox;
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel {
+	private JComboBox<String> cmbGrafica;
+	private String tipoGrafica = "Barras horizontales";
+	
+	public Ventana3() {
+		setLayout(new BorderLayout());
+		
+		String[] opciones = {"Lineas y puntos", "Barras horizontales"};
+		
+		cmbGrafica = new JComboBox<String>(opciones);
+		
+		cmbGrafica.addActionListener(new ActionListener() {
+			
+			@Override
+			public void actionPerformed(ActionEvent e) {
+				tipoGrafica = cmbGrafica.getSelectedItem().toString();
+				repaint();
+			}
+		});
+		
+		add(cmbGrafica, BorderLayout.NORTH);
+	}
+
+    public int yoga = 0;
+    public int spinning = 0;
+    public int pilates = 0;
+    public int crossfit = 0;
+    public int zumba = 0;
+    public int natacion = 0;
+    
+    public int lunes = 0;
+    public int martes = 0;
+    public int miercoles = 0;
+    public int jueves = 0;
+    public int viernes = 0;
+    public int sabado = 0;
+    public int domingo = 0;
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+        //falta el total
+        Graphics2D g2 = (Graphics2D) g;
+        
+        if (tipoGrafica.equals("Lineas y puntos")) {
+        	// Puntos
+        	g2.fillOval(50, 300 - lunes * 20, 10, 10);
+        	g2.fillOval(100, 300 - martes * 20, 10, 10);
+        	g2.fillOval(150, 300 - miercoles * 20, 10, 10);
+        	g2.fillOval(200, 300 - jueves * 20, 10, 10);
+        	g2.fillOval(250, 300 - viernes * 20, 10, 10);
+        	g2.fillOval(300, 300 - sabado * 20, 10, 10);
+        	g2.fillOval(350, 300 - domingo * 20, 10, 10);
+
+        	// Líneas que unen los puntos
+        	g2.drawLine(55, 305 - lunes * 20, 105, 305 - martes * 20);
+        	g2.drawLine(105, 305 - martes * 20, 155, 305 - miercoles * 20);
+        	g2.drawLine(155, 305 - miercoles * 20, 205, 305 - jueves * 20);
+        	g2.drawLine(205, 305 - jueves * 20, 255, 305 - viernes * 20);
+        	g2.drawLine(255, 305 - viernes * 20, 305, 305 - sabado * 20);
+        	g2.drawLine(305, 305 - sabado * 20, 355, 305 - domingo * 20);
+
+        	// Días
+        	g2.drawString("Lunes", 40, 330);
+        	g2.drawString("Martes", 85, 330);
+        	g2.drawString("Miér.", 140, 330);
+        	g2.drawString("Jueves", 190, 330);
+        	g2.drawString("Viernes", 240, 330);
+        	g2.drawString("Sáb.", 300, 330);
+        	g2.drawString("Dom.", 345, 330);
+		}
+        else {
+        	g2.setColor(Color.BLUE);
+            //						alto	ancho
+            g2.fillRect(90, 50, yoga * 20, 20);
+
+            g2.setColor(Color.RED);
+            g2.fillRect(90, 100, spinning * 20, 20);
+
+            g2.setColor(Color.GREEN);
+            g2.fillRect(90, 150, pilates * 20, 20);
+
+            g2.setColor(Color.ORANGE);
+            g2.fillRect(90, 200, crossfit * 20, 20);
+
+            g2.setColor(Color.MAGENTA);
+            g2.fillRect(90, 250, zumba * 20, 20);
+
+            g2.setColor(Color.CYAN);
+            g2.fillRect(90, 300, natacion * 20, 20);
+            
+            g2.setColor(Color.BLACK);
+            g2.drawString("Yoga", 25, 63);
+            g2.drawString("Spinning", 25, 113);
+            g2.drawString("Pilates", 25, 163);
+            g2.drawString("CrossFit", 25, 213);
+            g2.drawString("Zumba", 25, 263);
+            g2.drawString("Natación", 25, 313);
+            
+             								//x	 //y		
+            g2.drawString("Total: " + yoga, 250, 63);
+            g2.drawString("Total: " + spinning, 250, 113);
+            g2.drawString("Total: " + pilates, 250, 163);
+            g2.drawString("Total: " + crossfit, 250, 213);
+            g2.drawString("Total: " + zumba, 250, 263);
+            g2.drawString("Total: " + natacion, 250, 313);
+        } 
+    }
+}

@@ -2,12 +2,18 @@
 <section name="Workbench">
 	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
 		<item value="false" key="isRegEx"/>
-		<item value="actividad" key="selection"/>
+		<item value="ActionLis" key="selection"/>
 		<item value="false" key="casesensitive"/>
 		<item value="false" key="incremental"/>
 		<item value="true" key="wrap"/>
 		<item value="false" key="wholeword"/>
 		<list key="findhistory">
+			<item value="actionLis"/>
+			<item value="action"/>
+			<item value="jtabbed"/>
+			<item value="dia"/>
+			<item value="lunes"/>
+			<item value="repaint"/>
 			<item value="actividad"/>
 			<item value="panelGraficas.yoga++"/>
 			<item value="int fila"/>
@@ -17,12 +23,6 @@
 			<item value="jPAnel"/>
 			<item value="scrollR"/>
 			<item value="scroll"/>
-			<item value="s"/>
-			<item value="joption"/>
-			<item value="btnRe"/>
-			<item value="btnRe "/>
-			<item value="getText"/>
-			<item value="trim"/>
 		</list>
 		<list key="replacehistory">
 		</list>

@@ -240,8 +240,9 @@ public class Ventana1 extends JPanel{
 	                txtEdad.setText("");
 	                cmbCuota.setSelectedIndex(0);
 	                txtNombre.requestFocusInWindow();
+	                
+	                panelActividades.eliminarSocio(nombre, apellidos);
 	            }
-	            panelActividades.eliminarSocio(nombre, apellidos);
             }
         });
     }

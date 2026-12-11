@@ -296,14 +296,41 @@ public class Ventana2 extends JPanel{
 		String socioAntiguo = nombreAntiguo + " " + apellidosAntiguos;
 		String socioNuevo = nombreNuevo + " " + apellidosNuevos;
 		for(int i = 0; i < cmbSocioExiste.getItemCount(); i++) {
-			cmbSocioExiste.removeItemAt(i);
-			cmbSocioExiste.insertItemAt(socioNuevo, i);
+			if(cmbSocioExiste.getItemAt(i).equals(socioAntiguo)) {
+				cmbSocioExiste.removeItemAt(i);
+				cmbSocioExiste.insertItemAt(socioNuevo, i);
+				break;
+			}
 		}
 	}
 	
 	public void eliminarSocio(String nombre, String apellidos) {
         cmbSocioExiste.removeItem(nombre + " " + apellidos);
     }
+	
+	public int getAforoYoga() {
+	    return aforoYoga;
+	}
+
+	public int getAforoSpinning() {
+	    return aforoSpinning;
+	}
+
+	public int getAforoPilates() {
+	    return aforoPilates;
+	}
+
+	public int getAforoCrossFit() {
+	    return aforoCrossFit;
+	}
+
+	public int getAforoZumba() {
+	    return aforoZumba;
+	}
+
+	public int getAforoNatacion() {
+	    return aforoNatacion;
+	}
 	
 	public static void main(String[] args) {
 	        Ventana2 ventana = new Ventana2(panelGraficas);

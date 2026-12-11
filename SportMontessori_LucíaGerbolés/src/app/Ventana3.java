@@ -10,7 +10,6 @@ import java.awt.Insets;
 import javax.swing.JPanel;
 
 public class Ventana3 extends JPanel {
-
     public int yoga = 0;
     public int spinning = 0;
     public int pilates = 0;
@@ -51,7 +50,7 @@ public class Ventana3 extends JPanel {
         g2.drawString("Zumba", 25, 263);
         g2.drawString("Natación", 25, 313);
         
-         								//x	 //y		
+         								//x	//y		
         g2.drawString("Total: " + yoga, 250, 63);
         g2.drawString("Total: " + spinning, 250, 113);
         g2.drawString("Total: " + pilates, 250, 163);
