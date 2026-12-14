@@ -1,0 +1,116 @@
+package app;
+
+import java.awt.Color;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.GridBagConstraints;
+import java.awt.GridBagLayout;
+import java.awt.Insets;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel {
+	public String tipoGrafica = "A";
+	
+	//opcion a
+	public int lunes = 0;
+	public int martes = 0;
+	public int miercoles = 0;
+	public int jueves = 0;
+	public int viernes = 0;
+	public int sabado = 0;
+	public int domingo = 0;
+	
+	//opcion b
+    public int yoga = 0;
+    public int spinning = 0;
+    public int pilates = 0;
+    public int crossfit = 0;
+    public int zumba = 0;
+    public int natacion = 0;
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+        Graphics2D g2 = (Graphics2D) g;
+        if(tipoGrafica.equals("A")) {
+        	//opcion a
+        	g2.setColor(Color.BLACK);
+
+            // Ejes
+            g2.drawLine(50, 300, 550, 300);
+            g2.drawLine(50, 50, 50, 300);
+
+            // Líneas
+            g2.setColor(Color.BLUE);
+
+            g2.drawLine(80, 300 - lunes * 10, 140, 300 - martes * 10);
+            g2.drawLine(140, 300 - martes * 10, 200, 300 - miercoles * 10);
+            g2.drawLine(200, 300 - miercoles * 10, 260, 300 - jueves * 10);
+            g2.drawLine(260, 300 - jueves * 10, 320, 300 - viernes * 10);
+            g2.drawLine(320, 300 - viernes * 10, 380, 300 - sabado * 10);
+            g2.drawLine(380, 300 - sabado * 10, 440, 300 - domingo * 10);
+
+            // Puntos
+            g2.fillOval(75, 295 - lunes * 10, 10, 10);
+            g2.fillOval(135, 295 - martes * 10, 10, 10);
+            g2.fillOval(195, 295 - miercoles * 10, 10, 10);
+            g2.fillOval(255, 295 - jueves * 10, 10, 10);
+            g2.fillOval(315, 295 - viernes * 10, 10, 10);
+            g2.fillOval(375, 295 - sabado * 10, 10, 10);
+            g2.fillOval(435, 295 - domingo * 10, 10, 10);
+
+            // Días
+            g2.setColor(Color.BLACK);
+            g2.drawString("L", 80, 320);
+            g2.drawString("M", 140, 320);
+            g2.drawString("X", 200, 320);
+            g2.drawString("J", 260, 320);
+            g2.drawString("V", 320, 320);
+            g2.drawString("S", 380, 320);
+            g2.drawString("D", 440, 320);
+        }
+        else {
+	        //opcion b
+	        g2.setColor(Color.BLUE);
+	        //						alto	ancho
+	        g2.fillRect(90, 50, yoga * 20, 20);
+	
+	        g2.setColor(Color.RED);
+	        g2.fillRect(90, 100, spinning * 20, 20);
+	
+	        g2.setColor(Color.GREEN);
+	        g2.fillRect(90, 150, pilates * 20, 20);
+	
+	        g2.setColor(Color.ORANGE);
+	        g2.fillRect(90, 200, crossfit * 20, 20);
+	
+	        g2.setColor(Color.MAGENTA);
+	        g2.fillRect(90, 250, zumba * 20, 20);
+	
+	        g2.setColor(Color.CYAN);
+	        g2.fillRect(90, 300, natacion * 20, 20);
+	        
+	        //texto
+	        g2.setColor(Color.BLACK);
+	        g2.drawString("Yoga", 25, 63);
+	        g2.drawString("Spinning", 25, 113);
+	        g2.drawString("Pilates", 25, 163);
+	        g2.drawString("CrossFit", 25, 213);
+	        g2.drawString("Zumba", 25, 263);
+	        g2.drawString("Natación", 25, 313);
+	        
+	        //total							//x	//y		
+	        g2.drawString("Total: " + yoga, 500, 63);
+	        g2.drawString("Total: " + spinning, 500, 113);
+	        g2.drawString("Total: " + pilates, 500, 163);
+	        g2.drawString("Total: " + crossfit, 500, 213);
+	        g2.drawString("Total: " + zumba, 500, 263);
+	        g2.drawString("Total: " + natacion, 500, 313);
+        }
+    }
+    public static void main(String[] args) {
+        Ventana3 ventana = new Ventana3();
+        ventana.setVisible(true);
+    }
+}

@@ -1,0 +1,135 @@
+package app;
+
+import java.awt.Color;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.GridBagConstraints;
+import java.awt.GridBagLayout;
+import java.awt.Insets;
+
+import javax.swing.JPanel;
+
+public class Ventana3 extends JPanel {
+	//opcion a
+	public int lunes = 0;
+	public int martes = 0;
+	public int miercoles = 0;
+	public int jueves = 0;
+	public int viernes = 0;
+	public int sabado = 0;
+	public int domingo = 0;
+	
+	//opcion b
+    public int yoga = 0;
+    public int spinning = 0;
+    public int pilates = 0;
+    public int crossfit = 0;
+    public int zumba = 0;
+    public int natacion = 0;
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+        Graphics2D g2 = (Graphics2D) g;
+        //opcion a
+        // Eje X
+        g2.drawLine(80, 450, 600, 450);
+        // Eje Y
+        g2.drawLine(80, 450, 80, 350);
+        // Posiciones X de los días
+        int x1 = 100;
+        int x2 = 170;
+        int x3 = 240;
+        int x4 = 310;
+        int x5 = 380;
+        int x6 = 450;
+        int x7 = 520;
+     	// Posiciones Y según reservas
+        int y1 = 450 - (lunes * 10);
+        int y2 = 450 - (martes * 10);
+        int y3 = 450 - (miercoles * 10);
+        int y4 = 450 - (jueves * 10);
+        int y5 = 450 - (viernes * 10);
+        int y6 = 450 - (sabado * 10);
+        int y7 = 450 - (domingo * 10);
+        // Líneas
+        g2.setColor(Color.BLUE);
+
+        g2.drawLine(x1, y1, x2, y2);
+        g2.drawLine(x2, y2, x3, y3);
+        g2.drawLine(x3, y3, x4, y4);
+        g2.drawLine(x4, y4, x5, y5);
+        g2.drawLine(x5, y5, x6, y6);
+        g2.drawLine(x6, y6, x7, y7);
+
+        // Puntos
+        g2.fillOval(x1 - 5, y1 - 5, 10, 10);
+        g2.fillOval(x2 - 5, y2 - 5, 10, 10);
+        g2.fillOval(x3 - 5, y3 - 5, 10, 10);
+        g2.fillOval(x4 - 5, y4 - 5, 10, 10);
+        g2.fillOval(x5 - 5, y5 - 5, 10, 10);
+        g2.fillOval(x6 - 5, y6 - 5, 10, 10);
+        g2.fillOval(x7 - 5, y7 - 5, 10, 10);
+
+        // Días
+        g2.setColor(Color.BLACK);
+
+        g2.drawString("Lun", x1 - 10, 470);
+        g2.drawString("Mar", x2 - 10, 470);
+        g2.drawString("Mie", x3 - 10, 470);
+        g2.drawString("Jue", x4 - 10, 470);
+        g2.drawString("Vie", x5 - 10, 470);
+        g2.drawString("Sab", x6 - 10, 470);
+        g2.drawString("Dom", x7 - 10, 470);
+
+        // Totales encima de los puntos
+        g2.drawString("" + lunes, x1, y1 - 10);
+        g2.drawString("" + martes, x2, y2 - 10);
+        g2.drawString("" + miercoles, x3, y3 - 10);
+        g2.drawString("" + jueves, x4, y4 - 10);
+        g2.drawString("" + viernes, x5, y5 - 10);
+        g2.drawString("" + sabado, x6, y6 - 10);
+        g2.drawString("" + domingo, x7, y7 - 10);
+        
+        //opcion b
+        g2.setColor(Color.BLUE);
+        //						alto	ancho
+        g2.fillRect(90, 50, yoga * 20, 20);
+
+        g2.setColor(Color.RED);
+        g2.fillRect(90, 100, spinning * 20, 20);
+
+        g2.setColor(Color.GREEN);
+        g2.fillRect(90, 150, pilates * 20, 20);
+
+        g2.setColor(Color.ORANGE);
+        g2.fillRect(90, 200, crossfit * 20, 20);
+
+        g2.setColor(Color.MAGENTA);
+        g2.fillRect(90, 250, zumba * 20, 20);
+
+        g2.setColor(Color.CYAN);
+        g2.fillRect(90, 300, natacion * 20, 20);
+        
+        //texto
+        g2.setColor(Color.BLACK);
+        g2.drawString("Yoga", 25, 63);
+        g2.drawString("Spinning", 25, 113);
+        g2.drawString("Pilates", 25, 163);
+        g2.drawString("CrossFit", 25, 213);
+        g2.drawString("Zumba", 25, 263);
+        g2.drawString("Natación", 25, 313);
+        
+        //total							//x	//y		
+        g2.drawString("Total: " + yoga, 500, 63);
+        g2.drawString("Total: " + spinning, 500, 113);
+        g2.drawString("Total: " + pilates, 500, 163);
+        g2.drawString("Total: " + crossfit, 500, 213);
+        g2.drawString("Total: " + zumba, 500, 263);
+        g2.drawString("Total: " + natacion, 500, 313);
+    }
+    public static void main(String[] args) {
+        Ventana3 ventana = new Ventana3();
+        ventana.setVisible(true);
+    }
+}

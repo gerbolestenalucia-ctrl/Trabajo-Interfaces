@@ -2,27 +2,27 @@
 <section name="Workbench">
 	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
 		<item value="false" key="isRegEx"/>
-		<item value="ActionLis" key="selection"/>
+		<item value="modeloRe" key="selection"/>
 		<item value="false" key="casesensitive"/>
 		<item value="false" key="incremental"/>
 		<item value="true" key="wrap"/>
 		<item value="false" key="wholeword"/>
 		<list key="findhistory">
-			<item value="actionLis"/>
-			<item value="action"/>
-			<item value="jtabbed"/>
-			<item value="dia"/>
-			<item value="lunes"/>
-			<item value="repaint"/>
-			<item value="actividad"/>
-			<item value="panelGraficas.yoga++"/>
-			<item value="int fila"/>
-			<item value="scrollRe"/>
-			<item value="center"/>
-			<item value="jPAnelpri"/>
-			<item value="jPAnel"/>
-			<item value="scrollR"/>
-			<item value="scroll"/>
+			<item value="modeloRe"/>
+			<item value="columnasRe"/>
+			<item value="columnas"/>
+			<item value="+ &quot;\nGráfica: &quot; + panelGraficas"/>
+			<item value="+ &quot;\nGráfica: &quot; + panelGraficasç"/>
+			<item value="grafica + "/>
+			<item value="gra"/>
+			<item value="tabla"/>
+			<item value="option"/>
+			<item value="string dia"/>
+			<item value="panel.add"/>
+			<item value="add"/>
+			<item value="boto"/>
+			<item value="botones"/>
+			<item value="panelB"/>
 		</list>
 		<list key="replacehistory">
 		</list>
